@@ -21,6 +21,10 @@ python -m unittest -v
 
 ## دیپلوی روی Render
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/aahdneudydhhe-eng/telegram-bot/tree/arena/01a04b4f-telegram-bot)
+
+روی دکمه بالا بزنید، مقدار `TELEGRAM_BOT_TOKEN` را وارد کنید و Deploy را تأیید کنید.
+
 1. این مخزن را به Render متصل کنید.
 2. با Blueprint موجود در `render.yaml` یک سرویس بسازید.
 3. در تنظیمات سرویس، متغیر محرمانهٔ `TELEGRAM_BOT_TOKEN` را با **توکن جدید** مقداردهی کنید.
